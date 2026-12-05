@@ -1,0 +1,16 @@
+{{/* En-tête d'accueil : nom, titre, bio, compétences, CV. Réglages dans hugo.toml → [params.hero] */}}
+{{ $hero := .Site.Params.hero }}
+<div class="text-center max-w-2xl mx-auto py-6 mb-8">
+  <h1 class="text-gray-900 dark:text-white font-bold title-font text-4xl mb-2">{{ .Site.Params.Author }}</h1>
+  {{ with $hero.headline }}<p class="text-xl text-blue-500 mb-4">{{ . }}</p>{{ end }}
+  {{ with $hero.skills }}
+  <p class="mb-4">
+    {{ range . }}<span class="inline-block bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-200 text-xs tracking-wide rounded px-2 py-1 m-1">{{ . }}</span>{{ end }}
+  </p>
+  {{ end }}
+  {{ with $hero.bio }}<p class="text-gray-600 dark:text-gray-300 leading-relaxed mb-5">{{ . }}</p>{{ end }}
+  <p>
+    {{ with $hero.cvFr }}<a href="{{ . }}" class="inline-block bg-blue-500 hover:bg-blue-600 text-white rounded px-4 py-2 m-1">CV — Français</a>{{ end }}
+    {{ with $hero.cvEn }}<a href="{{ . }}" class="inline-block bg-blue-500 hover:bg-blue-600 text-white rounded px-4 py-2 m-1">CV — English</a>{{ end }}
+  </p>
+</div>

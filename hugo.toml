@@ -1,0 +1,44 @@
+# ============================================================
+#  Portfolio — Hugo + thème Showcase
+# ============================================================
+baseURL = "https://simon-gonand.com/"        
+locale = "en"
+defaultContentLanguage = "en"
+title = "Simon Gonand — Gameplay Programmer"
+theme = "showcase"
+
+disableKinds = ["taxonomy", "term", "RSS"]
+pluralizeListTitles = false   # must stay at false, other filter are broken
+
+[[cascade]]
+  [cascade.build]
+    render = "never"
+    list = "always"
+  [cascade.target]
+    kind = "page"
+
+[pagination]
+  pagerSize = 1000            # All the project on the same page
+
+[params]
+  author = "Simon Gonand"
+  description = "Portfolio of Simon Gonand, Gameplay Programmer" 
+  hideAutoMenu = false        # Filter menu is generated from content/ folder
+  multipage = false           # One page with dynamic tags
+  darkMode = true
+  paginate = 1000
+
+  [params.hero]
+    headline = "Gameplay Programmer"
+    bio = "I am a passionate Gameplay Programmer working in this industry since 2023. Proficient in existing engines such as Unreal or Unity. I'm mostly programming in C++ and C#. I also know how to work with Perforce, Git and Plastic SCM."
+    cvEn = "https://cvdesignr.com/p/6975e91d4f74a"   # ex: "/cv/cv-en.pdf"
+
+  [params.social]
+    linkedin = "https://linkedin.com/in/simon-gonand"
+    github = "https://github.com/simon-gonand"
+    email = "simongonand@gmail.com"
+
+[[menus.main]]
+  name = "Contact"
+  url = "mailto:simongonand@gmail.com"
+  weight = 100

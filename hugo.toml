@@ -7,6 +7,7 @@ defaultContentLanguage = "en"
 title = "Simon Gonand — Gameplay Programmer"
 theme = "showcase"
 
+enableRobotsTXT = true
 disableKinds = ["taxonomy", "term", "RSS"]
 pluralizeListTitles = false   # must stay at false, other filter are broken
 
@@ -16,6 +17,13 @@ pluralizeListTitles = false   # must stay at false, other filter are broken
     list = "always"
   [cascade.target]
     kind = "page"
+	
+[[cascade]]
+  [cascade.build]
+    render = "never"
+    list = "always"
+  [cascade.target]
+    kind = "section"
 
 [pagination]
   pagerSize = 1000            # All the project on the same page
@@ -27,6 +35,8 @@ pluralizeListTitles = false   # must stay at false, other filter are broken
   multipage = false           # One page with dynamic tags
   darkMode = true
   paginate = 1000
+  htmlLang = "en"
+  ogImage = ""
 
   [params.hero]
     headline = "Gameplay Programmer"

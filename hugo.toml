@@ -1,7 +1,7 @@
 # ============================================================
 #  Portfolio — Hugo + thème Showcase
 # ============================================================
-baseURL = "https://simon-gonand.com/"        
+baseURL = "https://simon-gonand.github.io/"     
 locale = "en"
 defaultContentLanguage = "en"
 title = "Simon Gonand — Gameplay Programmer"
